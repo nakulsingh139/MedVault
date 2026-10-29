@@ -1,0 +1,27 @@
+@'
+# Environment secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies and builds
+node_modules/
+dist/
+build/
+coverage/
+
+# Logs and editor files
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Uploaded user files
+uploads/*
+!uploads/.gitkeep
+'@ | Set-Content -Encoding utf8 .gitignore
