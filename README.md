@@ -3,6 +3,14 @@
 A production-quality web application that stores a person's essential medical information
 in one secure place and provides **QR-based emergency access** for first responders.
 
+
+**🚀 Live Demo:** [MedVault – Healthcare Management Platform](https://medvault-ashok.netlify.app)
+
+**💻 Backend API:** https://medvault-backend-sax5.onrender.com
+
+
+
+
 ![Tech Stack](https://img.shields.io/badge/React-18-blue)
 ![Tech Stack](https://img.shields.io/badge/TypeScript-5-blue)
 ![Tech Stack](https://img.shields.io/badge/Node.js-20-green)
